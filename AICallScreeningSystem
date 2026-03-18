@@ -1,0 +1,10 @@
+# High-level architecture for AI Call Screening Assistant
+class AICallScreeningSystem:
+    def __init__(self):
+        self.components = {
+            'speech_to_text': 'Real-time transcription',
+            'intent_classifier': 'Call purpose detection',
+            'screening_engine': 'Call qualification logic',
+            'response_generator': 'Natural language responses',
+            'call_routing': 'Destination management'
+        }
